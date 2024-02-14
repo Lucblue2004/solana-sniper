@@ -1,8 +1,8 @@
 import { ParsedTransactionWithMeta, PublicKey, Connection, ParsedAccountData, TokenBalance } from '@solana/web3.js'
 import { Currency, CurrencyAmount, LiquidityPoolKeysV4, Token, TokenAmount, WSOL } from '@raydium-io/raydium-sdk'
 import { getAssociatedTokenAddressSync, MINT_SIZE, MintLayout } from '@solana/spl-token'
-import { BURN_ACC_ADDRESS } from './Addresses'
-import { KNOWN_SCAM_ACCOUNTS } from './BlackLists'
+import { BURN_ACC_ADDRESS } from './PoolValidator/Addresses'
+import { KNOWN_SCAM_ACCOUNTS } from './PoolValidator/BlackLists'
 import { BN } from "@project-serum/anchor";
 import chalk from 'chalk'
 import { delay } from './Utils'
